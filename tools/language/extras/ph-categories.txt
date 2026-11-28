@@ -1,0 +1,48 @@
+# Hand-written for this project (not copied from any list). One token per word; '#' lines are category names.
+# taglish-texting
+sana-all charot lodi petmalu werpa pogi ganda jowa jowang bes beshie bestie mars pare pareng utol tropa tropang barkada
+lakas-trip trip-lang gigil kilig nakakakilig nakakagigil nakakaloka naloka loka-loka anyare ayos-lang ayoko ayaw sige
+hala hayst hays naku nako ay-nako grabe grabeng talaga naman nga lang pala kasi diba hane ano-ba tara tayo-na
+oks okay-lang sakto sapul sablay tulog-na gising-na otw otw-na hanap-buhay bahala-na pakisabi pakiusap paki
+kain-na kain-tayo ingat-ka ingat-po salamat-po walang-anuman pasensya pasensiya paumanhin sorry-po mano-po po opo ho oho
+bagets dalaga binata tsismis tsismosa chika chismis kachika kakilig aww charing joke-lang char hugot
+# government-ids
+SSS PhilHealth Pag-IBIG Pagibig GSIS TIN NBI LTO LTFRB PSA DOLE DSWD DepEd CHED TESDA DOH DOTr DPWH DICT BIR BSP SEC DTI
+COMELEC Comelec PhilSys PhilID UMID NAIA OFW OWWA POEA DMW PNP LGU Barangay Brgy
+barangay-clearance cedula sedula notaryo notaryado sertipiko birth-certificate marriage-certificate
+# food
+adobo sinigang kare-kare kaldereta menudo afritada mechado bulalo sisig lechon lechon-kawali tapsilog tosilog longsilog
+silog tapa tocino longganisa daing tuyo dilis bagoong patis toyo suka calamansi kalamansi sawsawan
+pancit palabok lomi mami goto arroz-caldo lugaw champorado puto kutsinta bibingka suman biko kakanin
+halo-halo mais-con-yelo turon banana-cue camote-cue ube ube-halaya leche-flan taho buko-pie polvoron pastillas
+balut penoy isaw betamax adidas kwek-kwek fishball kikiam siomai siopao
+pandesal ensaymada monay hopia pan-de-coco tinapay
+sampalok sitaw talong ampalaya kangkong pechay okra labanos upo kalabasa saging mangga
+Jollibee Mang-Inaw Mang-Inasal Chowking Greenwich Goldilocks Max's Bonchon Yellowcab Potato-Corner Tim-Hortons Mercury-Drug
+# transport
+jeep jeepney tricycle trike padyak pedicab habal-habal motorela bus UV-Express FX tren MRT LRT PNR EDSA SLEX NLEX TPLEX SCTEX
+terminal pamasahe pasahe barya sukli bayad sakay baba para-po sa-tabi-lang
+Grab Angkas Joyride Move-It Beep Beep-card Sakay
+byahe biyahe byaheng traffic trapik rush-hour
+# money-ewallet
+GCash Maya PayMaya Coins-ph ShopeePay GoTyme BPI BDO Metrobank Landbank UnionBank Security-Bank PNB Chinabank RCBC EastWest
+padala remit remittance sahod suweldo sweldo bonus hulog hulugan utang utangan bayad-na bayaran babayaran
+cash-in cash-out e-load load promo data-load piso pisos sentimos barya tipid ipon lugi kita puhunan negosyo
+Shopee Lazada TikTok-Shop Foodpanda Lalamove
+# family-kinship
+nanay tatay mama papa inay itay nanang tatang ate kuya ading bunso panganay tito tita tito-tita lolo lola
+pamangkin pinsan kapatid anak apo manugang biyenan hipag bayaw ninong ninang inaanak kumare kumpare balae
+mag-asawa asawa mister misis mahal sinta irog
+# school-work
+thesis requirements memo payslip ojt OJT sir ma'am maam boss supervisor manager klase eskwela eskwelahan guro titser
+estudyante mag-aaral kaklase kapitbahay katrabaho opisina trabaho trabahador empleyado kompanya
+enrollment tuition scholarship Scholar diploma TOR transcript
+Ateneo Atenista Lasalyano La-Salle UP UST PUP FEU Adamson Mapua Ateneo-de-Manila
+# faith-traditions
+simbang-gabi misa-de-gallo noche-buena nochebuena media-noche pasko paskuhan parol belen aguinaldo ninong
+fiesta pista novena rosaryo santo-rosaryo santo-niño Santo-Niño Sinulog Ati-Atihan Dinagyang Panagbenga Pahiyas MassKara
+Semana-Santa pabasa senakulo visita-iglesia Undas undas Todos-los-Santos pagbabasa kaluluwa
+simbahan kapilya pari pastor obispo madre
+# nature-regions-misc
+Luzon Visayas Mindanao Kabisayaan Maynila Metro-Manila Kamaynilaan Kalakhang-Maynila
+Ilocos Cagayan Bicol Bicolano Ilokano Kapampangan Pangasinense Tagalog Cebuano Bisaya Waray Hiligaynon Maranao Tausug

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KeyBoard</string>
+    <string name="ime_name">KeyBoard</string>
+    <string name="subtype_en">English (QWERTY)</string>
+    <string name="subtype_fil">Filipino (QWERTY)</string>
+</resources>

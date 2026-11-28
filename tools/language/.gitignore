@@ -1,0 +1,3 @@
+# Large third-party inputs are fetched by fetch_inputs.sh; only the GPL Tagalog sources are
+# committed (third_party/) so the Filipino asset's corresponding source ships with the project.
+inputs/
